@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Marko Support</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1d1d1f;
+    --muted: #5c5c61;
+    --rule: #d9d9de;
+    --link: #0b57d0;
+    --box: #f5f5f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1c1e;
+      --fg: #f2f2f4;
+      --muted: #a6a6ad;
+      --rule: #3a3a3e;
+      --link: #8ab4f8;
+      --box: #26262a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 1rem 0 0.25rem; }
+  h2 { font-size: 1.25rem; line-height: 1.3; margin: 2.2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1.05rem; line-height: 1.35; margin: 1.5rem 0 0.3rem; }
+  p, ul, ol { margin: 0.6rem 0; }
+  ul, ol { padding-left: 1.4rem; }
+  li { margin: 0.3rem 0; }
+  a { color: var(--link); }
+  code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--box); padding: 0.1em 0.3em; border-radius: 4px; overflow-wrap: anywhere; }
+  .meta { color: var(--muted); margin: 0; }
+  .box { background: var(--box); border-radius: 10px; padding: 0.9rem 1.1rem; margin: 1.2rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Marko Support</h1>
+<p class="meta">Help for Marko, a screenshot and annotation app for Mac.</p>
+
+<h2>What Marko is</h2>
+<p>Marko captures a region, window, menu or display of your Mac screen, or takes a photo with a camera. You then mark it up with arrows, text, shapes, highlights, numbered steps and blur. You can copy the result, drag it into another app, or export it as PNG, JPEG, TIFF, GIF, BMP or PDF. Marko has no account and no network access. Your captures stay on your Mac.</p>
+<p>On the Mac App Store, Marko is listed as "Marko: Screenshot &amp; Markup".</p>
+
+<h2>Requirements</h2>
+<ul>
+<li>A Mac with Apple silicon.</li>
+<li>macOS 14 or later.</li>
+<li>Screen Recording permission, to capture the screen. Opening and editing images and PDFs does not need it.</li>
+</ul>
+
+<h2>Allow Screen Recording</h2>
+<p>The first time you capture, Marko explains what it will do. Click Continue. macOS then asks for permission.</p>
+<ol>
+<li>Open System Settings &gt; Privacy &amp; Security &gt; Screen &amp; System Audio Recording.</li>
+<li>Turn on Marko.</li>
+<li>Quit Marko and open it again if macOS asks you to.</li>
+</ol>
+<div class="box">
+<p><strong>If you clicked Don't Allow or Not Now.</strong> Marko still works for opening, editing and exporting images and PDFs. To capture later, start a capture again. If permission is still missing, Marko shows a message with an "Open System Settings" button. Turn Marko on in the list shown above, then quit and reopen Marko.</p>
+<p>macOS shows its own permission request only once. After that, the setting can be changed only in System Settings. To check the state, choose Help &gt; Screen Recording Diagnostics. The report shows the permission state and does not trigger a request.</p>
+</div>
+
+<h2>Recent captures</h2>
+<p>Marko keeps your recent screen captures and camera photos so you can reopen them from the Recent list in the left sidebar. This is on by default. Marko keeps up to 20 entries and up to 300 MB, and deletes the oldest first. The files are stored only on your Mac, inside Marko's app container, and are excluded from backups. Nothing is uploaded.</p>
+<p>For reference, the folder is:</p>
+<p><code>~/Library/Containers/io.techlanes.marko/Data/Library/Application Support/io.techlanes.marko/Recents/</code></p>
+<h3>To clear them</h3>
+<ul>
+<li>All entries: choose Marko &gt; Settings, then click "Clear Recent Captures...", then Clear.</li>
+<li>One entry: right-click it in the Recent list and choose "Remove from Recent".</li>
+<li>To stop keeping them: in Settings, clear the "Keep recent captures" checkbox. Marko offers to delete the entries already stored.</li>
+</ul>
+<p>Images you open from files, images you paste, and PDFs are never added to Recent.</p>
+
+<h2>Frequently asked questions</h2>
+
+<h3>1. Why does Marko need Screen Recording?</h3>
+<p>macOS requires it for any app that reads the contents of the screen. Marko reads only the area, window or display you choose, when you start a capture. It does not record in the background. Marko has no network access, so it cannot send what it reads.</p>
+
+<h3>2. I allowed Screen Recording, but capture still fails.</h3>
+<p>Quit Marko completely (Marko &gt; Quit Marko) and open it again. macOS often applies the permission only after a restart of the app. If it still fails, turn Marko off and on again in System Settings &gt; Privacy &amp; Security &gt; Screen &amp; System Audio Recording, then reopen Marko.</p>
+
+<h3>3. A keyboard shortcut does nothing.</h3>
+<p>Open Marko &gt; Settings. Next to each shortcut Marko shows "Registered" or "Unavailable". Another app may already use that key combination. Click the shortcut box and press a different combination, which must include Command, Option or Control. The default shortcuts avoid the ones macOS uses for its own screenshots. Marko must be running for global shortcuts to work.</p>
+
+<h3>4. Can I use Blur to hide a password or personal data?</h3>
+<p>Do not rely on it. Blur is a pixelate (mosaic) effect. It reduces detail, but text can sometimes still be guessed. Crop the area out, or cover it with a solid shape. Also note that a saved <code>.marko</code> file keeps the original pixels under a Blur and keeps hidden layers. Share an exported PNG, JPEG or PDF instead.</p>
+
+<h3>5. Which file formats can I export?</h3>
+<p>PNG, JPEG, TIFF, GIF, BMP and PDF. PNG, JPEG and PDF have buttons in the Export section. Click "More" for the others. WebP is not supported. To keep editing later, use File &gt; Save to make an editable <code>.marko</code> document.</p>
+
+<h3>6. Does Marko collect or send any data?</h3>
+<p>No. Marko has no network access, no account, no ads and no analytics. See the <a href="privacy.html">privacy policy</a>.</p>
+
+<h2>Contact</h2>
+<p>Write to <a href="mailto:mcervoni@techlanes.io">mcervoni@techlanes.io</a>. Please say which macOS version and which Marko version you use (Marko &gt; About Marko), and what you did before the problem. Do not send screenshots that contain private information.</p>
+
+<p><a href="privacy.html">Privacy policy</a></p>
+</main>
+</body>
+</html>
