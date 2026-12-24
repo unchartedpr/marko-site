@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Marko Guide</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1d1d1f;
+    --muted: #5c5c61;
+    --rule: #d9d9de;
+    --link: #0b57d0;
+    --box: #f5f5f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1c1e;
+      --fg: #f2f2f4;
+      --muted: #a6a6ad;
+      --rule: #3a3a3e;
+      --link: #8ab4f8;
+      --box: #26262a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 1rem 0 0.25rem; }
+  h2 { font-size: 1.25rem; line-height: 1.3; margin: 2.2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1.05rem; line-height: 1.35; margin: 1.5rem 0 0.3rem; }
+  p, ul, ol { margin: 0.6rem 0; }
+  ul, ol { padding-left: 1.4rem; }
+  li { margin: 0.3rem 0; }
+  a { color: var(--link); }
+  code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--box); padding: 0.1em 0.3em; border-radius: 4px; overflow-wrap: anywhere; }
+  .meta { color: var(--muted); margin: 0; }
+  .box { background: var(--box); border-radius: 10px; padding: 0.9rem 1.1rem; margin: 1.2rem 0; }
+  nav ul { columns: 2 14rem; list-style: none; padding-left: 0; }
+  .tablewrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; margin: 0.6rem 0; }
+  th, td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+<h1>Marko Guide</h1>
+<p class="meta">How to capture, mark up and share with Marko on your Mac. This guide covers version 1.0.1.</p>
+
+<h2 id="overview">What Marko does</h2>
+<ul>
+<li><strong>Capture:</strong> an area, a window, an open menu or a whole display, right away or after a countdown. You can also take a photo with a camera.</li>
+<li><strong>Mark up:</strong> arrows, text, shapes, highlights, blur, numbered steps and stamps. Crop, resize, rotate or flip the image.</li>
+<li><strong>Layers:</strong> reorder, hide or delete every annotation, at any time.</li>
+<li><strong>Share:</strong> drag the result into another app, copy it, or export it as PNG, JPEG, TIFF, GIF, BMP or PDF.</li>
+<li><strong>Tabs:</strong> keep your captures together in one window, or give each its own.</li>
+<li><strong>Recent captures:</strong> go back to an earlier capture and keep editing it.</li>
+<li><strong>Private:</strong> no account, no ads and no network access. Your captures stay on your Mac unless you share them.</li>
+</ul>
+<p>Marko needs a Mac with Apple silicon and macOS 14 or later.</p>
+
+<nav aria-label="Contents">
+<ul>
+<li><a href="#start">Your first capture</a></li>
+<li><a href="#capture">Capture types</a></li>
+<li><a href="#tabs">Tabs and windows</a></li>
+<li><a href="#markup">Markup tools</a></li>
+<li><a href="#layers">Layers</a></li>
+<li><a href="#share">Share and export</a></li>
+<li><a href="#recent">Recent captures</a></li>
+<li><a href="#shortcuts">Keyboard shortcuts</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#permissions">Permissions</a></li>
+<li><a href="#names">If you have version 1.0.0</a></li>
+</ul>
+</nav>
+
+<h2 id="start">Your first capture</h2>
+<ol>
+<li>Click <strong>New capture</strong> at the top of the left sidebar.</li>
+<li>The first time, Marko explains why it needs Screen Recording. Click Continue, then allow Marko when macOS asks. macOS may ask you to quit and reopen Marko. Then click New capture again.</li>
+<li>Drag over the part of the screen you want. The capture opens in Marko.</li>
+<li>The Arrow tool is ready. Drag on the image to point at something.</li>
+<li>Drag the <strong>Drag to share</strong> tile, at the bottom right, into a message, a document or a folder.</li>
+</ol>
+
+<h2 id="capture">Capture types</h2>
+<p>There are four ways to start a capture:</p>
+<ul>
+<li>The New capture button takes an Area Snap. The arrow on its right side lists every type.</li>
+<li>The Capture menu.</li>
+<li>The Marko icon in the menu bar.</li>
+<li>A <a href="#shortcuts">keyboard shortcut</a>, from any app, while Marko is running.</li>
+</ul>
+<p>Marko hides its own windows while you capture the screen and brings them back afterwards.</p>
+
+<h3>Area Snap</h3>
+<p>Drag over the area you want. Marko shows the size as you drag and captures when you let go. Press Escape to cancel.</p>
+<h3>Entire Screen Snap</h3>
+<p>Captures a whole display. If you have more than one, click the one you want.</p>
+<h3>Window Snap</h3>
+<p>Move the pointer over a window to highlight it, then click. Marko captures only that window, without its shadow and without anything in front of it.</p>
+<h3>Menu Snap</h3>
+<p>Marko starts a countdown. Open the menu you want before it ends, and leave it open. If Marko finds no open menu, it captures the whole display and tells you.</p>
+<h3>Timed Area Snap</h3>
+<p>Select an area, then get the screen ready while Marko counts down. The countdown is 5 seconds unless you change "Capture delay" in Settings.</p>
+<h3>Previous Area Snap</h3>
+<p>Captures the same area as last time, without selecting it again. If your displays have changed since then, Marko offers to let you select a new area.</p>
+<h3>Camera Snap</h3>
+<p>Shows a live preview. Choose a camera if you have more than one, then click Take Photo.</p>
+<h3>Images and PDFs you already have</h3>
+<p>Choose File &gt; Open, or drag a file onto the canvas. To use an image you copied, choose File &gt; New from Clipboard. To start from an empty canvas, choose File &gt; New Blank Document. The pages of a PDF appear in a Pages list in the sidebar.</p>
+<p>To stop a countdown, click Cancel in it, or choose Capture &gt; Cancel Pending Capture.</p>
+
+<h2 id="tabs">Tabs and windows</h2>
+<p>New captures open as tabs in the current Marko window. So do captures you pick from the Recent list. If Marko shows an empty window you have not used, the capture opens there.</p>
+<ul>
+<li><strong>Move a tab to its own window:</strong> drag the tab out of the tab bar.</li>
+<li><strong>Bring it back:</strong> drag its tab onto the tab bar of the other window. Your unsaved changes and undo history move with it.</li>
+</ul>
+<p>If you prefer a window for each capture, choose Marko &gt; Settings and set "Open new captures in" to Separate windows. Marko's windows then have no tab bar.</p>
+
+<h2 id="markup">Markup tools</h2>
+<p>The tools are above the image. Shape, Highlight and Steps have a small arrow in the corner. Click it to choose another tool from that group.</p>
+<ul>
+<li><strong>Select:</strong> click an annotation to select it. Drag it to move it, or drag a handle to change it.</li>
+<li><strong>Arrow:</strong> drag to draw. Drag the handle in the middle to curve it. Hold Option while you draw to put the head at the other end.</li>
+<li><strong>Text:</strong> click and type. Double-click text to edit it later. "Text outline" helps text stand out on a busy background.</li>
+<li><strong>Shape:</strong> Rectangle, Rounded Rectangle, Ellipse or Line.</li>
+<li><strong>Highlight:</strong> Highlighter or Marker, for freehand strokes.</li>
+<li><strong>Blur:</strong> drag over an area to pixelate it. Read the note below before you use it on private information.</li>
+<li><strong>Crop:</strong> drag the handles around the part to keep, then click Apply or press Return. Drag a handle beyond the image to add space around it.</li>
+<li><strong>Steps:</strong> click to place a numbered badge. The next click places the next number. If you delete a step, Edit &gt; Renumber Steps closes the gap.</li>
+<li><strong>Stamps:</strong> in the Steps menu: Approved, Rejected, Question, Important and Perfect. Drag as you place a stamp to give it a pointer. With a stamp selected, choose "Edit Stamp Label..." to add a short text.</li>
+</ul>
+<div class="box">
+<p><strong>Do not rely on Blur to hide private information.</strong> It reduces detail, but text can sometimes still be guessed. Crop the area out, then share an exported image, not a <code>.marko</code> document.</p>
+</div>
+<h3>Color and size</h3>
+<p>In the Style section on the right, choose one of ten colors and a size from 1 to 5. For any other color, choose Tools &gt; Custom Color. A change also applies to the selected annotation.</p>
+<h3>Useful keys</h3>
+<ul>
+<li>Hold Shift while you draw to keep lines and arrows at 45-degree steps, and shapes square or round.</li>
+<li>Hold Option and drag an annotation to duplicate it.</li>
+<li>Press the arrow keys to move the selected annotation a little. Add Shift to move it ten times as far.</li>
+<li>Press Delete to remove the selected annotation.</li>
+</ul>
+<h3>Change the whole image</h3>
+<p>The Image menu has Resize Image, Expand Canvas to Fit Annotations, Rotate Right, Rotate Left and Flip Horizontal. These commands and Crop are not available for PDF pages.</p>
+
+<h2 id="layers">Layers</h2>
+<p>Every annotation is a layer, listed at the top right. The top row is in front.</p>
+<ul>
+<li>Click a row to select that annotation.</li>
+<li>Drag a row up or down to change the order.</li>
+<li>Click the eye to hide a layer, and click it again to show it.</li>
+<li>Select a row and press Delete to remove the layer.</li>
+</ul>
+<div class="box">
+<p><strong>Hidden is not deleted.</strong> A hidden layer is left out when you copy, share, print or export. It stays in a saved <code>.marko</code> document. Delete the layer before you give that document to someone else.</p>
+</div>
+
+<h2 id="share">Share and export</h2>
+<p>In the Export section on the right, choose a format and a size (Full size or 50 percent). The buttons are PNG, JPEG and PDF. "More" has TIFF, GIF and BMP. JPEG also has a Quality slider.</p>
+<ul>
+<li><strong>Drag to share:</strong> drag the tile into another app or into Finder.</li>
+<li><strong>Copy:</strong> puts the marked-up image on the clipboard.</li>
+<li><strong>Save:</strong> exports an image file. You choose the name, place, format and resolution.</li>
+<li><strong>File &gt; Share:</strong> opens the macOS Share menu.</li>
+<li><strong>File &gt; Print:</strong> prints the image.</li>
+</ul>
+<p>To change the file name, double-click the name under the image.</p>
+<h3>Keep an editable copy</h3>
+<p>Choose File &gt; Save to make a <code>.marko</code> document. You can open it later and change every annotation. It also keeps the original image, including what is under a Blur or outside a crop. To send someone the result, export an image instead.</p>
+
+<h2 id="recent">Recent captures</h2>
+<p>Marko keeps your recent screen captures and camera photos in the left sidebar, newest first. Click one to open it. If it is already open, Marko brings it to the front. When you close a capture, your changes are kept in its Recent entry, unless you choose File &gt; Discard.</p>
+<ul>
+<li><strong>How many:</strong> 20, unless you choose 5, 10 or 50 in Settings. Together they use at most 300 MB. Marko deletes the oldest first, but never one that is open.</li>
+<li><strong>Remove one:</strong> right-click it and choose "Remove from Recent".</li>
+<li><strong>Remove all:</strong> choose Marko &gt; Settings and click "Clear Recent Captures...".</li>
+<li><strong>Turn it off:</strong> in Settings, clear "Keep recent captures".</li>
+</ul>
+<p>Recent captures stay on your Mac and are not included in backups. Images and PDFs you open, and images you paste, are not added. For anything you want to keep, save a document or export an image.</p>
+
+<h2 id="shortcuts">Keyboard shortcuts</h2>
+<h3>Capture from any app</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Capture</th><th>Default shortcut</th></tr>
+<tr><td>Area Snap</td><td>Option-Shift-Command-5</td></tr>
+<tr><td>Entire Screen Snap</td><td>Option-Shift-Command-6</td></tr>
+<tr><td>Window Snap</td><td>Option-Shift-Command-7</td></tr>
+<tr><td>Menu Snap</td><td>Option-Shift-Command-8</td></tr>
+<tr><td>Timed Area Snap</td><td>Control-Option-Shift-Command-5</td></tr>
+<tr><td>Previous Area Snap</td><td>Control-Option-Shift-Command-6</td></tr>
+<tr><td>Camera Snap</td><td>None. You can set one in Settings.</td></tr>
+</table>
+</div>
+<p>To change one, choose Marko &gt; Settings, click its box and press the new keys. Include Command, Option or Control. Marko shows "Registered" when the shortcut works, or "Unavailable" when it could not be set, for example because another app uses it.</p>
+<h3>Tools</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Tool</th><th>Shortcut</th></tr>
+<tr><td>Select</td><td>Option-Command-V</td></tr>
+<tr><td>Arrow</td><td>Option-Command-A</td></tr>
+<tr><td>Text</td><td>Option-Command-T</td></tr>
+<tr><td>Rectangle</td><td>Option-Command-R</td></tr>
+<tr><td>Rounded Rectangle</td><td>Option-Command-U</td></tr>
+<tr><td>Ellipse</td><td>Option-Command-O</td></tr>
+<tr><td>Line</td><td>Option-Command-L</td></tr>
+<tr><td>Highlighter</td><td>Option-Command-I</td></tr>
+<tr><td>Marker</td><td>Option-Command-M</td></tr>
+<tr><td>Blur (Pixelate)</td><td>Option-Command-X</td></tr>
+<tr><td>Crop</td><td>Option-Command-K</td></tr>
+<tr><td>Numbered step</td><td>Option-Command-N</td></tr>
+<tr><td>Stamp</td><td>Option-Command-P</td></tr>
+<tr><td>Size 1 to 5</td><td>Option-Command-1 to 5</td></tr>
+</table>
+</div>
+<h3>Other commands</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Action</th><th>Shortcut</th></tr>
+<tr><td>Copy the image</td><td>Shift-Command-C</td></tr>
+<tr><td>Export</td><td>Command-E</td></tr>
+<tr><td>Save an editable document</td><td>Command-S</td></tr>
+<tr><td>New from Clipboard</td><td>Shift-Command-N</td></tr>
+<tr><td>Open</td><td>Command-O</td></tr>
+<tr><td>Undo / Redo</td><td>Command-Z / Shift-Command-Z</td></tr>
+<tr><td>Duplicate an annotation</td><td>Command-D</td></tr>
+<tr><td>Bring Forward / Send Backward</td><td>Option-Command-] / Option-Command-[</td></tr>
+<tr><td>Zoom to Fit / Actual Size</td><td>Command-0 / Command-1</td></tr>
+<tr><td>Settings</td><td>Command-,</td></tr>
+</table>
+</div>
+
+<h2 id="settings">Settings</h2>
+<p>Choose Marko &gt; Settings.</p>
+<ul>
+<li><strong>Appearance:</strong> System, Light or Dark. System follows your Mac.</li>
+<li><strong>Capture delay:</strong> 1 to 60 seconds, for Timed Area Snap and Menu Snap. The default is 5.</li>
+<li><strong>Automatically copy screenshots to clipboard:</strong> copies each screen capture as soon as you take it, before any markup. Off by default. Camera photos are not copied.</li>
+<li><strong>Open new captures in:</strong> Tabs (the default) or Separate windows.</li>
+<li><strong>Arrow head:</strong> where the drag ends (the default) or where it starts.</li>
+<li><strong>Expanded canvas fill:</strong> White (the default) or Transparent, for space you add around an image.</li>
+<li><strong>Show capture menu in the menu bar:</strong> on by default.</li>
+<li><strong>Open at login:</strong> off by default.</li>
+<li><strong>Recent captures:</strong> keep them or not, how many to keep, and a button to clear them.</li>
+<li><strong>Global shortcuts:</strong> the capture shortcuts listed above.</li>
+<li><strong>Delete Temporary Drag &amp; Share Files:</strong> removes the copies Marko makes when you drag or share, except those from the last 5 minutes. Marko also removes them by itself after about an hour.</li>
+</ul>
+
+<h2 id="permissions">Permissions</h2>
+<ul>
+<li><strong>Screen Recording:</strong> needed for every screen capture. To change it, open System Settings &gt; Privacy &amp; Security &gt; Screen &amp; System Audio Recording and turn Marko on or off. Then quit and reopen Marko.</li>
+<li><strong>Camera:</strong> asked for only when you first choose Camera Snap. To change it, open System Settings &gt; Privacy &amp; Security &gt; Camera.</li>
+</ul>
+<p>You can open and mark up images and PDFs without either permission. If a capture does not work, see <a href="index.html">Marko Support</a>.</p>
+
+<h2 id="names">If you have version 1.0.0</h2>
+<p>Four capture types have new names in 1.0.1:</p>
+<div class="tablewrap">
+<table>
+<tr><th>Name in 1.0.1</th><th>Name in 1.0.0</th></tr>
+<tr><td>Area Snap</td><td>Screen Snap</td></tr>
+<tr><td>Entire Screen Snap</td><td>Fullscreen Snap</td></tr>
+<tr><td>Timed Area Snap</td><td>Timed Screen Snap</td></tr>
+<tr><td>Previous Area Snap</td><td>Previous Snapshot Area</td></tr>
+</table>
+</div>
+<p>Version 1.0.0 does not have tabs, the Appearance setting or the choice of how many recent captures to keep. To see your version, choose Marko &gt; About Marko.</p>
+
+<h2>Questions</h2>
+<p>Write to <a href="mailto:mcervoni@techlanes.io">mcervoni@techlanes.io</a>.</p>
+<p><a href="index.html">Support</a> &middot; <a href="privacy.html">Privacy policy</a></p>
+<p class="meta">Copyright &copy; 2026 Marcel Cervoni.<br>All rights reserved.</p>
+</main>
+</body>
+</html>
