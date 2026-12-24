@@ -126,7 +126,7 @@
 <li><strong>Move a tab to its own window:</strong> drag the tab out of the tab bar.</li>
 <li><strong>Bring it back:</strong> drag its tab onto the tab bar of the other window. Your unsaved changes and undo history move with it.</li>
 </ul>
-<p>If you prefer a window for each capture, choose Marko &gt; Settings and set "Open new captures in" to Separate windows. Marko's windows then have no tab bar.</p>
+<p>If you prefer a window for each capture, choose Marko &gt; Settings and set "Open new captures in" to Separate windows. Each new capture then gets its own window. Windows that already hold several tabs keep them.</p>
 
 <h2 id="markup">Markup tools</h2>
 <p>The tools are above the image. Shape, Highlight and Steps have a small arrow in the corner. Click it to choose another tool from that group.</p>
@@ -143,6 +143,7 @@
 </ul>
 <div class="box">
 <p><strong>Do not rely on Blur to hide private information.</strong> It reduces detail, but text can sometimes still be guessed. Crop the area out, then share an exported image, not a <code>.marko</code> document.</p>
+<p><strong>PDFs you open</strong> cannot be cropped. When you export one as PDF, text under a marker or shape can still be selected and copied. Export the page as PNG or JPEG instead, and check that nothing shows through.</p>
 </div>
 <h3>Color and size</h3>
 <p>In the Style section on the right, choose one of ten colors and a size from 1 to 5. For any other color, choose Tools &gt; Custom Color. A change also applies to the selected annotation.</p>
@@ -173,7 +174,7 @@
 <ul>
 <li><strong>Drag to share:</strong> drag the tile into another app or into Finder.</li>
 <li><strong>Copy:</strong> puts the marked-up image on the clipboard.</li>
-<li><strong>Save:</strong> exports an image file. You choose the name, place, format and resolution.</li>
+<li><strong>Save:</strong> exports an image file. You choose the name, place, format and size. For a PDF with several pages, you can also export every page as a numbered image file: Marko then asks for a folder.</li>
 <li><strong>File &gt; Share:</strong> opens the macOS Share menu.</li>
 <li><strong>File &gt; Print:</strong> prints the image.</li>
 </ul>
@@ -184,12 +185,12 @@
 <h2 id="recent">Recent captures</h2>
 <p>Marko keeps your recent screen captures and camera photos in the left sidebar, newest first. Click one to open it. If it is already open, Marko brings it to the front. When you close a capture, your changes are kept in its Recent entry, unless you choose File &gt; Discard.</p>
 <ul>
-<li><strong>How many:</strong> 20, unless you choose 5, 10 or 50 in Settings. Together they use at most 300 MB. Marko deletes the oldest first, but never one that is open.</li>
+<li><strong>How many:</strong> 20, unless you choose 5, 10 or 50 in Settings. Together they use at most 300 MB. Marko deletes the oldest first, but never one that is open, so the total can be higher while captures are open.</li>
 <li><strong>Remove one:</strong> right-click it and choose "Remove from Recent".</li>
 <li><strong>Remove all:</strong> choose Marko &gt; Settings and click "Clear Recent Captures...".</li>
 <li><strong>Turn it off:</strong> in Settings, clear "Keep recent captures".</li>
 </ul>
-<p>Recent captures stay on your Mac and are not included in backups. Images and PDFs you open, and images you paste, are not added. For anything you want to keep, save a document or export an image.</p>
+<p>Recent captures stay on your Mac and are not included in backups. Images and PDFs you open, and images you paste, are not added. A stored capture keeps the original image, including what is under a Blur or outside a crop. For anything you want to keep, save a document or export an image.</p>
 
 <h2 id="shortcuts">Keyboard shortcuts</h2>
 <h3>Capture from any app</h3>
